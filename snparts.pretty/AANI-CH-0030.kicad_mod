@@ -1,0 +1,166 @@
+(footprint "AANI-CH-0030"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "NFC antenna 10x4x0.8mm https://abracon.com/datasheets/AANI-CH-0030.pdf")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c82bbc74-c6f3-48f8-87d7-a4eaa760fbae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1f3a2cf6-c468-4624-8db1-f6bd590d834b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5f732c4-d12f-48e5-8713-93a1f9f89ddb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df01cd3b-37a9-4e91-85d1-c721d7e1a8ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5 -2)
+		(end 5 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "dc0cdf2d-ddfa-4e4f-bf36-fc1f91f5df52")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b07ca4ac-0903-4f3d-8229-8183d3e0ad10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -4.6 0 90)
+		(size 4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e0e12f89-8fdb-4e14-a493-5611bfc99fbc")
+	)
+	(pad "2" smd roundrect
+		(at 4.6 0 90)
+		(size 4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "253a33bb-3d6e-42b8-95bb-e58a3a7669a1")
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "AANI-CH-0030.step")
+			(type model)
+			(data |KLUv/WCRL2VZABp1bBMp8IyKcSwGfDgJcGkBlr5owFex/IJaNaLR0FyS3WQPAnYsFTeZyJrQSgV6
+				AQUB7AD7OD1pqlCRdEAQuyaURblMIsoyXZVIQk28SF4kkxRVlAtaKAN3lgzIsceA7ihTpeESmaRJ
+				RCBiR6GhQJCZcC4qMA7+gdAdzmhAD/RMmNg0PI1uScVyuPAzIH4auwzoeRqXFBFROwakjMY1mSxT
+				hTJVLhMlgrDkY5FxGGAkKDQYBRKZBo5TsUHgYC4wE06mYiPRuAxM18SS0IEMyMwQejQJKCwyE5cM
+				BIqLTYPNxQPMM1GBmdBgLiwcBhjNhuICo6nIXGgoHmpCOUyRS2VJ1mVVKJdIoioKJXIGOMdYYIiu
+				KLLAIE2WyGRaYHA4ngrn6KHjmHMOBWfyQBGgLktiXRHR02hEkglCsmgibDQLNBEP9ECPQ9qp2FhY
+				ZCQ2FQ4cynQ5zoLjeRrQ0yhgU8Dh9fY4ezBaxgFGgcWZIpFkiSRHk3FgPY1JEk0czzHgAzkeBpmJ
+				jcSJRFImU+HwNBoTi7ooVEWyTJHLVFEOCwyVKRJNEAsMh4+0tHtYFiqenZ2cm5uaqZmJiYmYlo+O
+				joyNjLt4+qqYeCFafuIdchq+34O9+Xbv9PLy8O7w7uzs7vrfre14ee00007t0O7s7P7/vb2f//eV
+				NTnz8a97N8N7e/t3vXv39sc2r6urp6Ojn5uf+X+bundzc6+udjZiX2dfW1s/Ozs3N/OyKucmJyIf
+				f3L3Me9u+vIpr27mRhUF9/bW9m0Z0Lsrtrayrq5qairqnZqimqbbdXYmb2pmKmpm/kFfsS7J23tC
+				Vey7iriPTGQYmAggTgQqEdLhBYECUBXLkNWQYlnVZXqITP+TCKvh4hAHCIQOd+j05VQ89Ifcu6qm
+				yGSxKomZqizLJVJZDtQkkgR+9t7NyOzdvMqYjKycjHx8bPzv7c3Le7uLDrm4uLe2t7avr3qurq2s
+				urmtrKurqsaqqah4aop6avr56dnZybnJuampuZ+ZiXl5afmW742NjM6Ii4uKiYmIiIiIeHh4ht7e
+				fbyYiryqh3nomYd4d2j3Z/eG7obNvIa6api5j4ZoeIZmaIbv783Pv9+/r6+fj49/b39v/+7u3v7e
+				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
+				4cElpyF0BHB5Ac2zMMR8tHcCRis=|
+			)
+			(checksum "8F0E783C8FF75D67DA1EAC4E2A6AFDC0")
+		)
+	)
+	(model "kicad-embed://AANI-CH-0030.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

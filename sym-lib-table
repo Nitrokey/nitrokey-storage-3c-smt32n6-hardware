@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "snparts")(type "KiCad")(uri "${KIPRJMOD}/snparts.kicad_sym")(options "")(descr ""))
+)
